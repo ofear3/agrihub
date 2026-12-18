@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en" data-theme="emerald">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farming Guides - Agricultural Information Hub</title>
+    <meta
+      name="description"
+      content="Categorized farming guides with step-by-step instructions."
+    />
+    <meta
+      name="keywords"
+      content="agriculture, farming guides, crop details, pest control, IPM, farming tips, agricultural hub"
+    />
+    <meta name="author" content="Agricultural Information Hub" />
+
+    <!-- DaisyUI and Tailwind CSS (CDN) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body
+    class="bg-base-100 text-base-content min-h-screen flex flex-col overflow-x-hidden"
+  >
+    <!-- BUILT-IN COMPONENT: DaisyUI Responsive Navbar (copy-paste component) -->
+    <div
+      class="navbar bg-base-200 shadow-sm sticky top-0 z-50 px-3 sm:px-6 lg:px-10"
+    >
+      <div class="navbar-start">
+        <!-- BUILT-IN COMPONENT: DaisyUI Dropdown Menu for Mobile -->
+        <div class="dropdown">
+          <div
+            tabindex="0"
+            role="button"
+            class="btn btn-ghost lg:hidden hover:bg-primary hover:text-primary-content"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />
+            </svg>
+          </div>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] mt-3 w-52 p-2 shadow space-y-1"
+          >
+            <li>
+              <a
+                href="index.html"
+                class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="guides.html"
+                class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold"
+                >Farming Guides</a
+              >
+            </li>
+            <li>
+              <a
+                href="crops.html"
+                class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+                >Crop Details</a
+              >
+            </li>
+            <li>
+              <a
+                href="pests.html"
+                class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+                >Pest Control</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+        <a
+          href="index.html"
+          class="btn btn-ghost text-lg sm:text-xl font-bold text-primary hover:bg-base-300 px-2"
+          >AgriHub</a
+        >
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 gap-1 font-medium">
+          <li>
+            <a
+              href="index.html"
+              class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="guides.html"
+              class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold"
+              >Farming Guides</a
+            >
+          </li>
+          <li>
+            <a
+              href="crops.html"
+              class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+              >Crop Details</a
+            >
+          </li>
+          <li>
+            <a
+              href="pests.html"
+              class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+              >Pest Control</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="navbar-end">
+        <a
+          href="contact.html"
+          class="btn btn-primary btn-xs sm:btn-sm transition-transform duration-200 hover:scale-105"
+          >Ask Expert</a
+        >
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+      <section class="py-14 sm:py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-12 space-y-3">
+          <h1 class="text-3xl sm:text-4xl font-bold text-primary">
+            Farming Guides
+          </h1>
+          <p class="text-sm sm:text-base text-base-content/80">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus
+            lacinia odio vitae vestibulum.
+          </p>
+        </div>
+
+        <!-- Functional Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10">
+          <button class="btn btn-sm btn-primary filter-btn" data-filter="all">
+            All Guides
+          </button>
+          <button
+            class="btn btn-sm btn-outline btn-primary filter-btn"
+            data-filter="season"
+          >
+            Seasons
+          </button>
+          <button
+            class="btn btn-sm btn-outline btn-primary filter-btn"
+            data-filter="crop"
+          >
+            Crop Types
+          </button>
+          <button
+            class="btn btn-sm btn-outline btn-primary filter-btn"
+            data-filter="method"
+          >
+            Farming Methods
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+          <div
+            class="card bg-base-200 shadow-sm hover:shadow-md transition-shadow filter-card"
+            data-category="season"
+          >
+            <div class="card-body space-y-2">
+              <div class="badge badge-secondary">Seasons</div>
+              <h2 class="card-title mt-1">Guide Title One</h2>
+              <p class="text-sm leading-relaxed">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis
+                sagittis ipsum. Praesent mauris.
+              </p>
+              <div class="card-actions justify-end pt-4">
+                <label for="guide_modal_1" class="btn btn-primary btn-sm"
+                  >Read Steps</label
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+          <div
+            class="card bg-base-200 shadow-sm hover:shadow-md transition-shadow filter-card"
+            data-category="crop"
+          >
+            <div class="card-body space-y-2">
+              <div class="badge badge-secondary">Crop Types</div>
+              <h2 class="card-title mt-1">Guide Title Two</h2>
+              <p class="text-sm leading-relaxed">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce
+                nec tellus sed augue semper porta.
+              </p>
+              <div class="card-actions justify-end pt-4">
+                <label for="guide_modal_2" class="btn btn-primary btn-sm"
+                  >Read Steps</label
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+          <div
+            class="card bg-base-200 shadow-sm hover:shadow-md transition-shadow filter-card"
+            data-category="method"
+          >
+            <div class="card-body space-y-2">
+              <div class="badge badge-secondary">Farming Methods</div>
+              <h2 class="card-title mt-1">Guide Title Three</h2>
+              <p class="text-sm leading-relaxed">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
+                massa. Vestibulum lacinia arcu eget nulla.
+              </p>
+              <div class="card-actions justify-end pt-4">
+                <label for="guide_modal_3" class="btn btn-primary btn-sm"
+                  >Read Steps</label
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUILT-IN COMPONENT: DaisyUI Checkbox Modal -->
+      <input type="checkbox" id="guide_modal_1" class="modal-toggle" />
+      <div class="modal" role="dialog">
+        <div class="modal-box">
+          <h3 class="text-lg font-bold text-primary">
+            Guide Title One - Step by Step
+          </h3>
+          <p class="py-3 text-sm">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec
+            odio. Praesent libero.
+          </p>
+          <ol class="list-decimal list-inside space-y-2 text-sm">
+            <li>
+              Step 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </li>
+            <li>
+              Step 2: Sed do eiusmod tempor incididunt ut labore et dolore magna
+              aliqua.
+            </li>
+            <li>
+              Step 3: Ut enim ad minim veniam, quis nostrud exercitation
+              ullamco.
+            </li>
+          </ol>
+          <div class="modal-action">
+            <label for="guide_modal_1" class="btn btn-primary">Close</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUILT-IN COMPONENT: DaisyUI Checkbox Modal -->
+      <input type="checkbox" id="guide_modal_2" class="modal-toggle" />
+      <div class="modal" role="dialog">
+        <div class="modal-box">
+          <h3 class="text-lg font-bold text-primary">
+            Guide Title Two - Step by Step
+          </h3>
+          <p class="py-3 text-sm">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur
+            sodales ligula in libero.
+          </p>
+          <ol class="list-decimal list-inside space-y-2 text-sm">
+            <li>
+              Step 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </li>
+            <li>Step 2: Sed dignissim lacinia nunc. Curabitur tortor.</li>
+            <li>
+              Step 3: Pellentesque nibh. Aenean quam. In scelerisque sem at
+              dolor.
+            </li>
+          </ol>
+          <div class="modal-action">
+            <label for="guide_modal_2" class="btn btn-primary">Close</label>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- BUILT-IN COMPONENT: DaisyUI Checkbox Modal -->
+      <input type="checkbox" id="guide_modal_3" class="modal-toggle" />
+      <div class="modal" role="dialog">
+        <div class="modal-box">
+          <h3 class="text-lg font-bold text-primary">
+            Guide Title Three - Step by Step
+          </h3>
+          <p class="py-3 text-sm">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
+            mattis. Sed convallis tristique sem.
+          </p>
+          <ol class="list-decimal list-inside space-y-2 text-sm">
+            <li>
+              Step 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </li>
+            <li>Step 2: Proin ut ligula vel nunc egestas porttitor.</li>
+            <li>
+              Step 3: Morbi lectus risus, iaculis vel, suscipit quis, luctus
+              non, massa.
+            </li>
+          </ol>
+          <div class="modal-action">
+            <label for="guide_modal_3" class="btn btn-primary">Close</label>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- BUILT-IN COMPONENT: DaisyUI Footer (copy-paste component) -->
+    <footer
+      class="footer footer-center bg-base-300 text-base-content p-6 sm:p-8 mt-16 border-t border-base-200"
+    >
+      <nav class="flex flex-wrap justify-center gap-4">
+        <a
+          href="index.html"
+          class="link link-hover hover:text-primary transition-colors"
+          >Home</a
+        >
+        <a
+          href="guides.html"
+          class="link link-hover hover:text-primary transition-colors"
+          >Farming Guides</a
+        >
+        <a
+          href="crops.html"
+          class="link link-hover hover:text-primary transition-colors"
+          >Crop Details</a
+        >
+        <a
+          href="pests.html"
+          class="link link-hover hover:text-primary transition-colors"
+          >Pest Control</a
+        >
+        <a
+          href="contact.html"
+          class="link link-hover hover:text-primary transition-colors"
+          >Contact</a
+        >
+      </nav>
+      <aside class="space-y-2">
+        <p class="font-semibold">Agricultural Information Hub</p>
+        <p id="liveDateTime" class="text-sm font-medium text-primary">
+          Loading date and time...
+        </p>
+        <p class="text-xs text-base-content/70">
+          Copyright 2026 - All rights reserved.
+        </p>
+      </aside>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

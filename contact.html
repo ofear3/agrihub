@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Experts - Agricultural Information Hub</title>
+  <meta name="description" content="Contact agricultural advisors and extension services.">
+  <meta name="keywords" content="agriculture, farming guides, crop details, pest control, IPM, farming tips, agricultural hub">
+  <meta name="author" content="Agricultural Information Hub">
+
+  <!-- DaisyUI and Tailwind CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- BUILT-IN COMPONENT: DaisyUI Responsive Navbar (copy-paste component) -->
+  <div class="navbar bg-base-200 shadow-sm sticky top-0 z-50 px-3 sm:px-6 lg:px-10">
+    <div class="navbar-start">
+      <!-- BUILT-IN COMPONENT: DaisyUI Dropdown Menu for Mobile -->
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden hover:bg-primary hover:text-primary-content">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] mt-3 w-52 p-2 shadow space-y-1">
+          <li><a href="index.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Home</a></li>
+          <li><a href="guides.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Farming Guides</a></li>
+          <li><a href="crops.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Crop Details</a></li>
+          <li><a href="pests.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Pest Control</a></li>
+          <li><a href="contact.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold">Contact</a></li>
+        </ul>
+      </div>
+      <a href="index.html" class="btn btn-ghost text-lg sm:text-xl font-bold text-primary hover:bg-base-300 px-2">AgriHub</a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-1 font-medium">
+        <li><a href="index.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Home</a></li>
+        <li><a href="guides.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Farming Guides</a></li>
+        <li><a href="crops.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Crop Details</a></li>
+        <li><a href="pests.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Pest Control</a></li>
+        <li><a href="contact.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-end">
+      <a href="contact.html" class="btn btn-primary btn-xs sm:btn-sm transition-transform duration-200 hover:scale-105">Ask Expert</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+    <section class="py-14 sm:py-20 px-4 max-w-5xl mx-auto">
+      <div class="text-center mb-12 space-y-3">
+        <h1 class="text-3xl sm:text-4xl font-bold text-primary">Contact Agricultural Experts</h1>
+        <p class="text-sm sm:text-base text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Submit your inquiry below.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- BUILT-IN COMPONENT: DaisyUI Card & Form Inputs (copy-paste component) -->
+        <div class="md:col-span-2 card bg-base-200 shadow-sm">
+          <div class="card-body">
+            <form id="contactForm" class="space-y-5">
+              <div class="form-control">
+                <label class="label"><span class="label-text font-medium">Full Name</span></label>
+                <input type="text" id="name" placeholder="Enter your name" class="input input-bordered w-full" required />
+              </div>
+
+              <div class="form-control">
+                <label class="label"><span class="label-text font-medium">Email Address</span></label>
+                <input type="email" id="email" placeholder="example@mail.com" class="input input-bordered w-full" required />
+              </div>
+
+              <div class="form-control">
+                <label class="label"><span class="label-text font-medium">Subject</span></label>
+                <input type="text" id="subject" placeholder="Enter subject" class="input input-bordered w-full" required />
+              </div>
+
+              <div class="form-control">
+                <label class="label"><span class="label-text font-medium">Message</span></label>
+                <textarea id="message" rows="4" placeholder="Write your message here" class="textarea textarea-bordered w-full" required></textarea>
+              </div>
+
+              <div class="form-control">
+                <label class="label"><span class="label-text font-medium">Attachment (Optional)</span></label>
+                <input type="file" id="attachment" class="file-input file-input-bordered w-full" accept="image/*,.pdf,.doc,.docx" />
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full hover:scale-[1.01] transition-transform">Submit Inquiry</button>
+            </form>
+
+            <!-- BUILT-IN COMPONENT: DaisyUI Alert (copy-paste component) -->
+            <div id="formMessage" class="alert alert-success mt-4 hidden">
+              <span>Thank you. Your inquiry has been submitted successfully.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+        <div class="card bg-base-200 shadow-sm h-fit">
+          <div class="card-body space-y-4">
+            <h2 class="card-title text-primary">Direct Contact</h2>
+            <p class="text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div>
+              <p class="font-semibold text-sm">Advisor Office</p>
+              <p class="text-sm">123 Farm Road, Dhaka, Bangladesh</p>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Email</p>
+              <p class="text-sm">advisor@agrihub.example.com</p>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Phone</p>
+              <p class="text-sm">+880 1700-000000</p>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Hours</p>
+              <p class="text-sm">Sun - Thu: 9:00 AM - 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BUILT-IN COMPONENT: DaisyUI Footer (copy-paste component) -->
+  <footer class="footer footer-center bg-base-300 text-base-content p-6 sm:p-8 mt-16 border-t border-base-200">
+    <nav class="flex flex-wrap justify-center gap-4">
+      <a href="index.html" class="link link-hover hover:text-primary transition-colors">Home</a>
+      <a href="guides.html" class="link link-hover hover:text-primary transition-colors">Farming Guides</a>
+      <a href="crops.html" class="link link-hover hover:text-primary transition-colors">Crop Details</a>
+      <a href="pests.html" class="link link-hover hover:text-primary transition-colors">Pest Control</a>
+      <a href="contact.html" class="link link-hover hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <aside class="space-y-2">
+      <p class="font-semibold">Agricultural Information Hub</p>
+      <p id="liveDateTime" class="text-sm font-medium text-primary">Loading date and time...</p>
+      <p class="text-xs text-base-content/70">Copyright 2026 - All rights reserved.</p>
+    </aside>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

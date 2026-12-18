@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Details - Agricultural Information Hub</title>
+  <meta name="description" content="Crop profiles organized by category.">
+  <meta name="keywords" content="agriculture, farming guides, crop details, pest control, IPM, farming tips, agricultural hub">
+  <meta name="author" content="Agricultural Information Hub">
+
+  <!-- DaisyUI and Tailwind CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- BUILT-IN COMPONENT: DaisyUI Responsive Navbar (copy-paste component) -->
+  <div class="navbar bg-base-200 shadow-sm sticky top-0 z-50 px-3 sm:px-6 lg:px-10">
+    <div class="navbar-start">
+      <!-- BUILT-IN COMPONENT: DaisyUI Dropdown Menu for Mobile -->
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden hover:bg-primary hover:text-primary-content">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] mt-3 w-52 p-2 shadow space-y-1">
+          <li><a href="index.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Home</a></li>
+          <li><a href="guides.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Farming Guides</a></li>
+          <li><a href="crops.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold">Crop Details</a></li>
+          <li><a href="pests.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Pest Control</a></li>
+          <li><a href="contact.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Contact</a></li>
+        </ul>
+      </div>
+      <a href="index.html" class="btn btn-ghost text-lg sm:text-xl font-bold text-primary hover:bg-base-300 px-2">AgriHub</a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-1 font-medium">
+        <li><a href="index.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Home</a></li>
+        <li><a href="guides.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Farming Guides</a></li>
+        <li><a href="crops.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content bg-primary text-primary-content font-semibold">Crop Details</a></li>
+        <li><a href="pests.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Pest Control</a></li>
+        <li><a href="contact.html" class="rounded-lg transition-colors duration-200 hover:bg-primary hover:text-primary-content">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-end">
+      <a href="contact.html" class="btn btn-primary btn-xs sm:btn-sm transition-transform duration-200 hover:scale-105">Ask Expert</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+    <section class="py-14 sm:py-20 px-4 max-w-6xl mx-auto">
+      <div class="text-center mb-12 space-y-3">
+        <h1 class="text-3xl sm:text-4xl font-bold text-primary">Crop Details</h1>
+        <p class="text-sm sm:text-base text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Organized by major crop categories.</p>
+      </div>
+
+      <!-- Functional Category Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10">
+        <button class="btn btn-sm btn-primary filter-btn" data-filter="all">All Crops</button>
+        <button class="btn btn-sm btn-outline btn-primary filter-btn" data-filter="grains">Grains</button>
+        <button class="btn btn-sm btn-outline btn-primary filter-btn" data-filter="fruits">Fruits</button>
+        <button class="btn btn-sm btn-outline btn-primary filter-btn" data-filter="vegetables">Vegetables</button>
+        <button class="btn btn-sm btn-outline btn-primary filter-btn" data-filter="cash">Cash Crops</button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+        <div class="card bg-base-100 shadow-md border border-base-300 hover:shadow-lg transition-shadow filter-card" data-category="grains">
+          <figure>
+            <img src="https://placehold.co/400x250/2e7d32/ffffff?text=Grains" alt="Grains" class="w-full h-44 object-cover" />
+          </figure>
+          <div class="card-body p-5 space-y-1">
+            <div class="badge badge-outline badge-primary">Grains</div>
+            <h2 class="card-title text-lg">Crop Sample One</h2>
+            <p class="text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="card-actions justify-end pt-3">
+              <button class="btn btn-sm btn-primary" onclick="crop_modal_1.showModal()">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+        <div class="card bg-base-100 shadow-md border border-base-300 hover:shadow-lg transition-shadow filter-card" data-category="fruits">
+          <figure>
+            <img src="https://placehold.co/400x250/388e3c/ffffff?text=Fruits" alt="Fruits" class="w-full h-44 object-cover" />
+          </figure>
+          <div class="card-body p-5 space-y-1">
+            <div class="badge badge-outline badge-primary">Fruits</div>
+            <h2 class="card-title text-lg">Crop Sample Two</h2>
+            <p class="text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="card-actions justify-end pt-3">
+              <button class="btn btn-sm btn-primary" onclick="crop_modal_2.showModal()">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+        <div class="card bg-base-100 shadow-md border border-base-300 hover:shadow-lg transition-shadow filter-card" data-category="vegetables">
+          <figure>
+            <img src="https://placehold.co/400x250/43a047/ffffff?text=Vegetables" alt="Vegetables" class="w-full h-44 object-cover" />
+          </figure>
+          <div class="card-body p-5 space-y-1">
+            <div class="badge badge-outline badge-primary">Vegetables</div>
+            <h2 class="card-title text-lg">Crop Sample Three</h2>
+            <p class="text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="card-actions justify-end pt-3">
+              <button class="btn btn-sm btn-primary" onclick="crop_modal_3.showModal()">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUILT-IN COMPONENT: DaisyUI Card (copy-paste component) -->
+        <div class="card bg-base-100 shadow-md border border-base-300 hover:shadow-lg transition-shadow filter-card" data-category="cash">
+          <figure>
+            <img src="https://placehold.co/400x250/1b5e20/ffffff?text=Cash+Crops" alt="Cash Crops" class="w-full h-44 object-cover" />
+          </figure>
+          <div class="card-body p-5 space-y-1">
+            <div class="badge badge-outline badge-primary">Cash Crops</div>
+            <h2 class="card-title text-lg">Crop Sample Four</h2>
+            <p class="text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="card-actions justify-end pt-3">
+              <button class="btn btn-sm btn-primary" onclick="crop_modal_4.showModal()">View Profile</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILT-IN COMPONENT: DaisyUI Modal (copy-paste component) -->
+    <dialog id="crop_modal_1" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-primary">Crop Sample One (Grains)</h3>
+        <div class="space-y-2 py-3 text-sm">
+          <p><strong>Varieties:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Cultivation Method:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Soil Requirements:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Harvesting:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+          <p><strong>Nutritional Value:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Uses:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="modal-action">
+          <form method="dialog"><button class="btn btn-primary">Close</button></form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- BUILT-IN COMPONENT: DaisyUI Modal (copy-paste component) -->
+    <dialog id="crop_modal_2" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-primary">Crop Sample Two (Fruits)</h3>
+        <div class="space-y-2 py-3 text-sm">
+          <p><strong>Varieties:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Cultivation Method:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Soil Requirements:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Harvesting:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+          <p><strong>Nutritional Value:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Uses:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="modal-action">
+          <form method="dialog"><button class="btn btn-primary">Close</button></form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- BUILT-IN COMPONENT: DaisyUI Modal (copy-paste component) -->
+    <dialog id="crop_modal_3" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-primary">Crop Sample Three (Vegetables)</h3>
+        <div class="space-y-2 py-3 text-sm">
+          <p><strong>Varieties:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Cultivation Method:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Soil Requirements:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Harvesting:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+          <p><strong>Nutritional Value:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Uses:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="modal-action">
+          <form method="dialog"><button class="btn btn-primary">Close</button></form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- BUILT-IN COMPONENT: DaisyUI Modal (copy-paste component) -->
+    <dialog id="crop_modal_4" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-primary">Crop Sample Four (Cash Crops)</h3>
+        <div class="space-y-2 py-3 text-sm">
+          <p><strong>Varieties:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Cultivation Method:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Soil Requirements:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Harvesting:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+          <p><strong>Nutritional Value:</strong> Lorem ipsum dolor sit amet.</p>
+          <p><strong>Uses:</strong> Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="modal-action">
+          <form method="dialog"><button class="btn btn-primary">Close</button></form>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- BUILT-IN COMPONENT: DaisyUI Footer (copy-paste component) -->
+  <footer class="footer footer-center bg-base-300 text-base-content p-6 sm:p-8 mt-16 border-t border-base-200">
+    <nav class="flex flex-wrap justify-center gap-4">
+      <a href="index.html" class="link link-hover hover:text-primary transition-colors">Home</a>
+      <a href="guides.html" class="link link-hover hover:text-primary transition-colors">Farming Guides</a>
+      <a href="crops.html" class="link link-hover hover:text-primary transition-colors">Crop Details</a>
+      <a href="pests.html" class="link link-hover hover:text-primary transition-colors">Pest Control</a>
+      <a href="contact.html" class="link link-hover hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <aside class="space-y-2">
+      <p class="font-semibold">Agricultural Information Hub</p>
+      <p id="liveDateTime" class="text-sm font-medium text-primary">Loading date and time...</p>
+      <p class="text-xs text-base-content/70">Copyright 2026 - All rights reserved.</p>
+    </aside>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
